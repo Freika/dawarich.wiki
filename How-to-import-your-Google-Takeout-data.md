@@ -14,7 +14,7 @@ If you already have your Takeout archive downloaded, proceed to bullet 7. There 
 12. Select "google" as a source
 13. Click on "Select file(s)" and select one or more JSON file from the directory of your extracted Takeout archive (Takeout -> Location history -> Semantic Location History). You can also select those JSON files and drag-and-drop them onto file selection area.
 14. Click on "Create Import" button.
-15. Wait some time while Dawarich works on your files.
+15. Wait a couple of minutes while Dawarich works on your files.
 16. You're beautiful!
 
 ## Video instruction
