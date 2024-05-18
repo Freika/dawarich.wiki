@@ -16,3 +16,7 @@ If you already have your Takeout archive downloaded, proceed to bullet 7. There 
 14. Click on "Create Import" button.
 15. Wait some time while Dawarich works on your files.
 16. You're beautiful!
+
+
+[CsHjsEb_Xlg](https://youtu.be/CsHjsEb_Xlg)
+[![How to import Google Takeout to Dawarich](http://img.youtube.com/vi/CsHjsEb_Xlg/0.jpg)](http://www.youtube.com/watch?v=CsHjsEb_Xlg "How to import Google Takeout to Dawarich")
