@@ -1,3 +1,9 @@
+There are two different type packages of data in your Google Takeout Archive: Semantic History and Records. Semantic History contains limited number of geopoints with extensive data, such as an addresses visited. Records contain a lot more geopoints, but doesn't have any other information than coordinates and timestamp of when geopoint was recorded.
+
+You will probably want to import both to have the most complete picture of your movements across the years, but since file formats are different, importing processes are different too.
+
+This page describes importing of Semantic History. To import Records (which is probably a lot bigger single JSON file), refer to the page on [How to import your Google Takeout data]
+
 If you already have your Takeout archive downloaded, proceed to bullet 7. There is also a video instruction below.
 
 1. Go to [Google Takeout](https://takeout.google.com/settings/takeout)
