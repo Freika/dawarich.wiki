@@ -1,0 +1,7 @@
+[Overland](https://overland.p3k.app/) is a mobile application for [iOS](https://apps.apple.com/us/app/overland-gps-tracker/id1292426766) and [Android](https://play.google.com/store/apps/details?id=com.openhumans.app.overland). To track your location using Overland, install it on your phone, open the app, click on "Settings", and find "Server URL" field. Click on it, and in the next screen you'll find "RECEIVER ENDPOINT URL" field.
+
+In your user settings in Dawarich you will find the url you need to paste in the "URL" field in Overland mobile app. This url should contain `api_key` key with value, generated for you by Dawarich. If the value is blank, regenerate the API key using the button "Generate API Key" in your Dawarich user settings. Copy the url and paste it in "RECEIVER ENDPOINT URL" field. Hit "Save".
+
+After setting the url in Overland, you're all set! Now you can return to main screen, start tracking, and when you see at least one location in "Queued", hit "Send now". Your location should be sent to your Dawarich instance. Refresh the map page on Dawarich and you should see the location you just sent.
+
+If it didn't work, feel free to open an issue or post a question in [Discord](https://discord.gg/pHsBjpt5J8) channel.
