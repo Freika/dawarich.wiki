@@ -2,6 +2,9 @@ Welcome to the Dawarich wiki!
 
 ## How-to's
 
+<details>
+  <summary>Click me</summary>
+
 ### General
 
 - [How to update user's password](https://github.com/Freika/dawarich/wiki/How-to-update-your-password)
@@ -22,3 +25,6 @@ Welcome to the Dawarich wiki!
 
 ### Export your data
 - [How to export your data from Dawarich](https://github.com/Freika/dawarich/wiki/How-to-export-your-data-from-Dawarich)
+</details>
+
+---
