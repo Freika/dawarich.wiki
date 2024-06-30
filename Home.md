@@ -21,7 +21,8 @@ Welcome to the Dawarich wiki!
 
 ### Import existing data
 - [How to import Google Takeout to Dawarich](https://github.com/Freika/dawarich/wiki/How-to-import-your-Google-Takeout-data)
-- [How to Import Google Semantic History to Dawarich](https://github.com/Freika/dawarich/wiki/How-to-import-your-Google-Semantic-History-data)
+- [How to import Google Semantic History to Dawarich](https://github.com/Freika/dawarich/wiki/How-to-import-your-Google-Semantic-History-data)
+- [How to import GPS data from your photos](https://github.com/Freika/dawarich/blob/master/docs/How_to_extract_geodata_from_photos.md)
 
 ### Export your data
 - [How to export your data from Dawarich](https://github.com/Freika/dawarich/wiki/How-to-export-your-data-from-Dawarich)
