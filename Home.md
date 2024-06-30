@@ -9,7 +9,7 @@ Welcome to the Dawarich wiki!
 ### Installation
 
 - [How to install Dawarich using Docker](https://github.com/Freika/dawarich/blob/master/docs/How_to_install_Dawarich_using_Docker.md)
-- [How to install Dawarich on Synology)(https://github.com/Freika/dawarich/blob/master/docs/How_to_install_Dawarich_on_Synology.md)
+- [How to install Dawarich on Synology](https://github.com/Freika/dawarich/blob/master/docs/How_to_install_Dawarich_on_Synology.md)
 
 ### Tracking your location
 
