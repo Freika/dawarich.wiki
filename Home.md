@@ -6,6 +6,11 @@ Welcome to the Dawarich wiki!
 
 - [How to update user's password](https://github.com/Freika/dawarich/wiki/How-to-update-your-password)
 
+### Installation
+
+- [How to install Dawarich using Docker](https://github.com/Freika/dawarich/blob/master/docs/How_to_install_Dawarich_using_Docker.md)
+- [How to install Dawarich on Synology)(https://github.com/Freika/dawarich/blob/master/docs/How_to_install_Dawarich_on_Synology.md)
+
 ### Tracking your location
 
 - [How to track your location to Dawarich with Overland](https://github.com/Freika/dawarich/wiki/How-to-track-your-location-to-Dawarich-with-Overland)
