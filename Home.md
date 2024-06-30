@@ -2,6 +2,10 @@ Welcome to the Dawarich wiki!
 
 ## How-to's
 
+### General
+
+- [How to update user's password](https://github.com/Freika/dawarich/wiki/How-to-update-your-password)
+
 ### Tracking your location
 
 - [How to track your location to Dawarich with Overland](https://github.com/Freika/dawarich/wiki/How-to-track-your-location-to-Dawarich-with-Overland)
