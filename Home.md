@@ -18,6 +18,7 @@ Welcome to the Dawarich wiki!
 
 - [How to track your location to Dawarich with Overland](https://github.com/Freika/dawarich/wiki/How-to-track-your-location-to-Dawarich-with-Overland)
 - [How to track your location to Dawarich with OwnTracks](https://github.com/Freika/dawarich/wiki/How-to-track-your-location-to-Dawarich-with-OwnTracks)
+- [How to track your location to Dawarich with GPSLogger](https://github.com/Freika/dawarich/wiki/How-to-track-your-location-to-Dawarich-with-GPSLogger)
 
 ### Import existing data
 - [How to import Google Takeout to Dawarich](https://github.com/Freika/dawarich/wiki/How-to-import-your-Google-Takeout-data)
