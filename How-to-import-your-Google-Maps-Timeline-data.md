@@ -1,6 +1,7 @@
 In December 2023, Google announced that Location History would now be saved locally to your device.  This puts the user's location data in control of the user themselves instead of on Google's servers.  As of Dawarich v0.8.2, you can import this data.  Here's how to do so!
 
 # Downloading Timeline Data from Google Maps
+
 ## iOS / iPadOS
 1. Open the _Google Maps_ app.
 2. Tap on your profile picture located on the top right of the screen.
@@ -10,6 +11,10 @@ In December 2023, Google announced that Location History would now be saved loca
 6. Scroll down to the _Location Settings_ section.
 7. Select _Export Timeline Data_.
 8. You should now be prompted to save a **location-history.json** file.  Save this somewhere you can access (ex. Google Drive, Nextcloud, an email, etc.).
+
+## Android
+
+*This section needs some love, but for now you can at least refer to the offial Google support: https://support.google.com/maps/thread/264641290/export-full-location-timeline-data-in-json-or-similar-format-in-the-new-version-of-timeline?hl=en*
 
 # Importing Timeline Data into Dawarich
 1. Browse to your Dawarich instance in a web browser.
