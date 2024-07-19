@@ -2,6 +2,10 @@ Welcome to the Dawarich wiki!
 
 ## How-to's
 
+## ⚠️ This Wiki might contain an obsolete information! ⚠️
+
+All up-to-date docs and tutorials are being published on [Dawarich's website](https://dawarich.app/docs/intro)
+
 <details>
   <summary>Click me</summary>
 
